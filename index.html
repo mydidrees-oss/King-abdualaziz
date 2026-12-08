@@ -6,599 +6,215 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>الملك عبدالعزيز | iidr_5</title>
+<meta name="theme-color" content="#09271e">
+
+<title>الملك عبدالعزيز | سيرة وطن</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
 
 <style>
 
-@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap');
+:root{
 
-:root {
+ --green:#09271e;--deep:#061a14;--light:#f6f3ea;
 
-  --green: #12352b;
+ --gold:#c9a45c;--gold2:#e8d6ad;--text:#26372e;
 
-  --gold: #c9a45c;
-
-  --cream: #f6f1e7;
-
-  --white: #fffdf8;
+ --muted:#758078;--white:#fff;
 
 }
 
-* {
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
 
-  box-sizing: border-box;
+body{font-family:Tajawal,sans-serif;background:var(--light);color:var(--text)}
 
-  margin: 0;
+a{text-decoration:none;color:inherit}
 
-  padding: 0;
+.container{width:min(1160px,90%);margin:auto}
+
+header{position:fixed;top:0;width:100%;z-index:99;background:#09271ef2;backdrop-filter:blur(12px);border-bottom:1px solid #c9a45c44}
+
+nav{height:76px;display:flex;justify-content:space-between;align-items:center}
+
+.logo{font-family:Amiri,serif;color:var(--gold2);font-size:25px}
+
+.logo small{display:block;font:11px Tajawal;text-align:center;color:white}
+
+.links{display:flex;gap:24px;list-style:none}
+
+.links a{color:#eee;font-size:14px;transition:.3s}
+
+.links a:hover{color:var(--gold)}
+
+.menu{display:none;background:none;border:1px solid #c9a45c;color:white;padding:8px 12px;font-size:20px}
+
+.hero{min-height:100vh;padding:150px 0 100px;display:flex;align-items:center;color:white;position:relative;overflow:hidden;background:radial-gradient(circle at 80% 30%,#23563d 0,transparent 35%),linear-gradient(120deg,#061a14,#103b2c)}
+
+.hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #c9a45c35;border-radius:50%;left:-160px;bottom:-200px;box-shadow:0 0 0 35px #c9a45c09,0 0 0 75px #c9a45c08}
+
+.hero-content{position:relative;z-index:2;max-width:760px}
+
+.tag{color:var(--gold2);letter-spacing:2px;font-size:13px;font-weight:bold;margin-bottom:22px}
+
+h1{font: bold clamp(48px,8vw,90px)/1.35 Amiri,serif;margin-bottom:18px}
+
+h1 span{color:var(--gold)}
+
+.hero p{font-size:18px;line-height:2;color:#d7e0d9;max-width:650px;margin-bottom:32px}
+
+.btn{display:inline-block;padding:14px 25px;margin:5px;border-radius:4px;font-weight:bold;transition:.3s}
+
+.primary{background:var(--gold);color:var(--green)}
+
+.secondary{border:1px solid var(--gold);color:var(--gold2)}
+
+.btn:hover{transform:translateY(-4px)}
+
+section{padding:95px 0}
+
+.heading{text-align:center;margin-bottom:50px}
+
+.heading small{color:#a17d42;font-weight:bold;letter-spacing:2px}
+
+.heading h2{font: bold clamp(30px,5vw,46px) Amiri,serif;color:var(--green);margin:12px 0}
+
+.heading p{color:var(--muted);line-height:1.9}
+
+.line{width:65px;height:3px;background:var(--gold);margin:18px auto}
+
+.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+
+.intro h3{font: bold 32px Amiri;color:var(--green);margin-bottom:18px}
+
+.intro p{line-height:2.2;color:#58665d;margin-bottom:14px}
+
+.quote{border-right:4px solid var(--gold);padding:17px 22px;background:#ece7d9;font:22px/1.9 Amiri;color:var(--green);margin-top:25px}
+
+.panel{background:linear-gradient(145deg,#174932,#061a14);border-radius:8px;padding:35px;min-height:350px;display:flex;flex-direction:column;justify-content:space-between;color:white;box-shadow:0 20px 50px #0002}
+
+.panel .symbol{font:100px Amiri;color:var(--gold)}
+
+.panel h3{font:30px Amiri;color:var(--gold2)}
+
+.panel p{color:#d5ded7;line-height:2}
+
+.dark{background:var(--green);color:white}
+
+.dark .heading h2{color:white}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+
+.stat{text-align:center;padding:28px 12px;border:1px solid #c9a45c55;border-radius:5px}
+
+.stat strong{display:block;font:36px Amiri;color:var(--gold);margin-bottom:8px}
+
+.stat span{font-size:14px;color:#d5ded7}
+
+.timeline-section{background:#eeeadd}
+
+.timeline{max-width:820px;margin:auto;position:relative}
+
+.timeline:before{content:"";position:absolute;right:17px;top:0;bottom:0;width:2px;background:var(--gold)}
+
+.event{position:relative;padding:0 58px 40px 0}
+
+.dot{position:absolute;right:7px;top:5px;width:22px;height:22px;background:var(--gold);border:5px solid #eeeadd;border-radius:50%}
+
+.year{display:inline-block;background:var(--green);color:var(--gold2);padding:6px 14px;margin-bottom:10px;font-weight:bold}
+
+.event h3{font:25px Amiri;color:var(--green);margin-bottom:7px}
+
+.event p{line-height:2;color:#68736b}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+
+.card{background:white;border:1px solid #e8e2d4;padding:30px;border-radius:6px;transition:.3s}
+
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 35px #0001}
+
+.icon{width:52px;height:52px;background:#edf1e9;border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:25px;margin-bottom:18px}
+
+.card h3{font:25px Amiri;color:var(--green);margin-bottom:10px}
+
+.card p{line-height:2;color:#68736b}
+
+.achievements{background:#f0ecdf}
+
+.achievement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+
+.achievement{background:white;padding:27px;border-bottom:3px solid var(--gold)}
+
+.achievement b{font:42px Amiri;color:var(--gold)}
+
+.achievement h3{color:var(--green);margin:12px 0}
+
+.achievement p{line-height:2;color:#68736b;font-size:15px}
+
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+
+.value{text-align:center;border:1px solid #e0d9ca;padding:25px 12px}
+
+.value strong{font-size:32px;color:var(--gold)}
+
+.value h3{color:var(--green);margin:12px 0}
+
+.value p{font-size:14px;line-height:1.8;color:var(--muted)}
+
+.closing{background:linear-gradient(120deg,#061a14,#174932);text-align:center;color:white}
+
+.closing h2{font:42px Amiri;color:var(--gold2);margin-bottom:18px}
+
+.closing p{max-width:760px;margin:auto;line-height:2.2;color:#d5ded7;font-size:17px}
+
+.sources{background:white}
+
+.source-list{max-width:800px;margin:auto;display:grid;gap:12px}
+
+.source{padding:18px;border:1px solid #e8e2d4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.source b{color:var(--green)}
+
+.source a{color:#a17d42}
+
+footer{background:#04150f;color:#cbd5ce;text-align:center;padding:35px 10px}
+
+footer strong{display:block;color:var(--gold);margin-top:12px;direction:ltr}
+
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}
+
+.reveal.show{opacity:1;transform:none}
+
+.top{position:fixed;bottom:20px;left:20px;border:0;border-radius:50%;width:44px;height:44px;background:var(--gold);color:var(--green);font-size:20px;display:none;z-index:90}
+
+.top.show{display:block}
+
+@media(max-width:800px){
+
+ .menu{display:block}
+
+ .links{display:none;position:absolute;top:76px;right:0;width:100%;background:var(--green);padding:25px;flex-direction:column}
+
+ .links.open{display:flex}
+
+ .intro{grid-template-columns:1fr}
+
+ .stats,.values{grid-template-columns:repeat(2,1fr)}
+
+ .achievement-grid{grid-template-columns:repeat(2,1fr)}
 
 }
 
-html {
+@media(max-width:550px){
 
-  scroll-behavior: smooth;
+ section{padding:70px 0}
 
-}
+ .cards,.achievement-grid{grid-template-columns:1fr}
 
-body {
+ .hero p{font-size:16px}
 
-  font-family: 'Cairo', sans-serif;
-
-  background: var(--cream);
-
-  color: #17231e;
-
-  line-height: 1.9;
-
-}
-
-/* القائمة */
-
-header {
-
-  background: var(--green);
-
-  color: white;
-
-  padding: 18px 8%;
-
-  display: flex;
-
-  justify-content: space-between;
-
-  align-items: center;
-
-  position: sticky;
-
-  top: 0;
-
-  z-index: 100;
-
-  box-shadow: 0 5px 20px #0002;
-
-}
-
-.logo {
-
-  font-weight: 800;
-
-  font-size: 20px;
-
-  color: var(--gold);
-
-}
-
-nav {
-
-  display: flex;
-
-  gap: 25px;
-
-}
-
-nav a {
-
-  color: white;
-
-  text-decoration: none;
-
-  font-size: 14px;
-
-  transition: .3s;
-
-}
-
-nav a:hover {
-
-  color: var(--gold);
-
-}
-
-/* الواجهة الرئيسية */
-
-.hero {
-
-  min-height: 85vh;
-
-  background:
-
-    radial-gradient(circle at 80% 20%, #315a45, transparent 40%),
-
-    linear-gradient(135deg, #0b211b, #1c4b3b);
-
-  color: white;
-
-  display: flex;
-
-  align-items: center;
-
-  padding: 70px 10%;
-
-  gap: 50px;
-
-}
-
-.hero-content {
-
-  flex: 1;
-
-}
-
-.hero h1 {
-
-  font-family: 'Amiri', serif;
-
-  font-size: clamp(45px, 7vw, 85px);
-
-  line-height: 1.3;
-
-  color: var(--gold);
-
-  margin-bottom: 20px;
-
-}
-
-.hero p {
-
-  font-size: 18px;
-
-  color: #e0e8df;
-
-  max-width: 600px;
-
-}
-
-.hero .subtitle {
-
-  color: #d8c18a;
-
-  font-weight: 700;
-
-  letter-spacing: 2px;
-
-}
-
-.hero-image {
-
-  flex: 1;
-
-  display: flex;
-
-  justify-content: center;
-
-}
-
-.circle {
-
-  width: 330px;
-
-  height: 330px;
-
-  border: 2px solid var(--gold);
-
-  border-radius: 50%;
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: center;
-
-  text-align: center;
-
-  box-shadow: 0 0 0 15px #ffffff08,
-
-              0 0 0 16px #c9a45c55;
-
-}
-
-.circle h2 {
-
-  font-family: 'Amiri', serif;
-
-  font-size: 55px;
-
-  color: var(--gold);
-
-}
-
-.circle span {
-
-  display: block;
-
-  font-size: 15px;
-
-  color: white;
-
-}
-
-/* الأزرار */
-
-.button {
-
-  display: inline-block;
-
-  margin-top: 30px;
-
-  padding: 13px 28px;
-
-  background: var(--gold);
-
-  color: var(--green);
-
-  border-radius: 10px;
-
-  text-decoration: none;
-
-  font-weight: 800;
-
-  transition: .3s;
-
-}
-
-.button:hover {
-
-  transform: translateY(-4px);
-
-  box-shadow: 0 10px 25px #0003;
-
-}
-
-/* الأقسام */
-
-section {
-
-  padding: 85px 9%;
-
-}
-
-.section-title {
-
-  text-align: center;
-
-  margin-bottom: 45px;
-
-}
-
-.section-title small {
-
-  color: #9c7a38;
-
-  font-weight: 800;
-
-}
-
-.section-title h2 {
-
-  font-family: 'Amiri', serif;
-
-  color: var(--green);
-
-  font-size: 45px;
-
-}
-
-.section-title p {
-
-  color: #68736b;
-
-}
-
-/* السيرة */
-
-.about {
-
-  display: grid;
-
-  grid-template-columns: 1fr 1fr;
-
-  gap: 25px;
-
-}
-
-.card {
-
-  background: var(--white);
-
-  border: 1px solid #e4ddcf;
-
-  border-radius: 18px;
-
-  padding: 30px;
-
-  box-shadow: 0 10px 30px #00000008;
-
-  transition: .3s;
-
-}
-
-.card:hover {
-
-  transform: translateY(-5px);
-
-  box-shadow: 0 15px 35px #00000012;
-
-}
-
-.card h3 {
-
-  color: var(--green);
-
-  margin-bottom: 12px;
-
-  font-size: 22px;
-
-}
-
-/* الخط الزمني */
-
-.timeline-section {
-
-  background: #eae4d7;
-
-}
-
-.timeline {
-
-  max-width: 850px;
-
-  margin: auto;
-
-  border-right: 3px solid var(--gold);
-
-  padding-right: 30px;
-
-}
-
-.event {
-
-  background: var(--white);
-
-  padding: 22px;
-
-  margin-bottom: 22px;
-
-  border-radius: 14px;
-
-  position: relative;
-
-}
-
-.event::before {
-
-  content: "";
-
-  position: absolute;
-
-  right: -41px;
-
-  top: 30px;
-
-  width: 17px;
-
-  height: 17px;
-
-  background: var(--green);
-
-  border: 3px solid var(--gold);
-
-  border-radius: 50%;
-
-}
-
-.year {
-
-  color: #9c7a38;
-
-  font-size: 25px;
-
-  font-weight: 800;
-
-}
-
-/* الإنجازات */
-
-.achievements {
-
-  display: grid;
-
-  grid-template-columns: repeat(3, 1fr);
-
-  gap: 20px;
-
-}
-
-.achievement {
-
-  background: var(--white);
-
-  padding: 25px;
-
-  border-radius: 16px;
-
-  border: 1px solid #e4ddcf;
-
-  transition: .3s;
-
-}
-
-.achievement:hover {
-
-  transform: translateY(-7px);
-
-  border-color: var(--gold);
-
-}
-
-.achievement .icon {
-
-  font-size: 35px;
-
-  color: #9c7a38;
-
-}
-
-.achievement h3 {
-
-  color: var(--green);
-
-  margin: 10px 0;
-
-}
-
-/* القيم */
-
-.values {
-
-  background: var(--green);
-
-  color: white;
-
-  text-align: center;
-
-}
-
-.values h2 {
-
-  color: var(--gold);
-
-  font-family: 'Amiri', serif;
-
-  font-size: 45px;
-
-  margin-bottom: 25px;
-
-}
-
-.values p {
-
-  max-width: 750px;
-
-  margin: auto;
-
-  color: #d5ddd5;
-
-}
-
-/* الفوتر */
-
-footer {
-
-  background: #0b211b;
-
-  color: white;
-
-  text-align: center;
-
-  padding: 30px 15px;
-
-}
-
-footer strong {
-
-  color: var(--gold);
-
-}
-
-footer small {
-
-  display: block;
-
-  color: #b9c7bc;
-
-  margin-top: 8px;
-
-}
-
-/* الجوال */
-
-@media (max-width: 800px) {
-
-  header {
-
-    flex-direction: column;
-
-    gap: 15px;
-
-  }
-
-  nav {
-
-    flex-wrap: wrap;
-
-    justify-content: center;
-
-    gap: 15px;
-
-  }
-
-  .hero {
-
-    flex-direction: column;
-
-    text-align: center;
-
-  }
-
-  .hero-image {
-
-    margin-top: 30px;
-
-  }
-
-  .circle {
-
-    width: 250px;
-
-    height: 250px;
-
-  }
-
-  .circle h2 {
-
-    font-size: 40px;
-
-  }
-
-  .about {
-
-    grid-template-columns: 1fr;
-
-  }
-
-  .achievements {
-
-    grid-template-columns: 1fr;
-
-  }
-
-  section {
-
-    padding: 60px 6%;
-
-  }
+ .source{flex-direction:column}
 
 }
 
@@ -610,361 +226,305 @@ footer small {
 
 <header>
 
-  <div class="logo">iidr_5 | تاريخ المملكة</div>
+ <nav class="container">
 
-  <nav>
+  <a class="logo" href="#home">الملك عبدالعزيز<small>سيرة وطن وتاريخ دولة</small></a>
 
-    <a href="#home">الرئيسية</a>
+  <button class="menu" id="menu">☰</button>
 
-    <a href="#about">السيرة</a>
+  <ul class="links" id="links">
 
-    <a href="#timeline">رحلة التوحيد</a>
+   <li><a href="#home">الرئيسية</a></li>
 
-    <a href="#achievements">الإنجازات</a>
+   <li><a href="#biography">السيرة</a></li>
 
-  </nav>
+   <li><a href="#timeline">الخط الزمني</a></li>
+
+   <li><a href="#unification">التوحيد</a></li>
+
+   <li><a href="#achievements">الإنجازات</a></li>
+
+   <li><a href="#sources">المصادر</a></li>
+
+  </ul>
+
+ </nav>
 
 </header>
 
-<!-- الواجهة الرئيسية -->
+<main>
 
-<div class="hero" id="home">
+<section class="hero" id="home">
 
-  <div class="hero-content">
+ <div class="container hero-content reveal">
 
-    <div class="subtitle">قصة وطن • سيرة قائد</div>
+  <div class="tag">المملكة العربية السعودية · التاريخ والتأسيس</div>
 
-    <h1>الملك عبدالعزيز<br>آل سعود</h1>
+  <h1>الملك <span>عبدالعزيز</span><br>صانع التاريخ</h1>
 
-    <p>
+  <p>رحلة قائد أسس دولة، ووحّد أرضًا، ووضع الأسس التي قامت عليها المملكة العربية السعودية الحديثة. قصة عزيمة ورؤية وإرادة صنعت مرحلة فارقة في تاريخ الجزيرة العربية.</p>
 
-      الملك المؤسس للمملكة العربية السعودية،
+  <a class="btn primary" href="#biography">اكتشف سيرته</a>
 
-      قائد مسيرة توحيد البلاد وبناء الدولة الحديثة،
+  <a class="btn secondary" href="#timeline">رحلة عبر الزمن</a>
 
-      وصاحب مرحلة تاريخية غيّرت مستقبل الجزيرة العربية.
-
-    </p>
-
-    <a href="#about" class="button">
-
-      اكتشف سيرته ←
-
-    </a>
-
-  </div>
-
-  <div class="hero-image">
-
-    <div class="circle">
-
-      <div>
-
-        <h2>عبدالعزيز</h2>
-
-        <span>الملك المؤسس</span>
-
-        <span>1876م — 1953م</span>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</div>
-
-<!-- السيرة -->
-
-<section id="about">
-
-  <div class="section-title">
-
-    <small>البدايات والنشأة</small>
-
-    <h2>سيرة بدأت من الرياض</h2>
-
-    <p>محطات من حياة الملك عبدالعزيز رحمه الله</p>
-
-  </div>
-
-  <div class="about">
-
-    <div class="card">
-
-      <h3>النشأة والتعليم</h3>
-
-      <p>
-
-        وُلد الملك عبدالعزيز بن عبدالرحمن بن فيصل آل سعود
-
-        في الرياض عام 1876م. نشأ في كنف والده الإمام
-
-        عبدالرحمن بن فيصل، وتعلم القراءة والكتابة والقرآن الكريم،
-
-        ودرس مبادئ العلوم الشرعية.
-
-      </p>
-
-    </div>
-
-    <div class="card">
-
-      <h3>استعادة الرياض</h3>
-
-      <p>
-
-        في عام 1902م تمكن الملك عبدالعزيز من استرداد الرياض،
-
-        وكانت هذه الخطوة بداية مرحلة جديدة في تاريخ الدولة
-
-        السعودية الحديثة، وانطلاقًا لمسيرة توحيد مناطق البلاد.
-
-      </p>
-
-    </div>
-
-  </div>
+ </div>
 
 </section>
 
-<!-- الخط الزمني -->
+<section id="biography">
+
+ <div class="container">
+
+  <div class="heading reveal"><small>البداية والتأسيس</small><h2>سيرة قائد غيّر مجرى التاريخ</h2><div class="line"></div><p>من نشأته في الرياض إلى تأسيس المملكة العربية السعودية.</p></div>
+
+  <div class="intro">
+
+   <div class="reveal">
+
+    <h3>الملك عبدالعزيز بن عبدالرحمن آل سعود</h3>
+
+    <p>هو الملك عبدالعزيز بن عبدالرحمن بن فيصل آل سعود، مؤسس المملكة العربية السعودية الحديثة وأول ملوكها. وُلد في مدينة الرياض عام 1876م تقريبًا، ونشأ في أسرة آل سعود التي ارتبط تاريخها بتاريخ الدولة السعودية.</p>
+
+    <p>انتقل مع أسرته إلى الكويت في مرحلة من حياته، وهناك عاش سنوات مهمة ساهمت في تكوين شخصيته وخبرته. ولم يتخلَّ عن هدف استعادة الرياض وإعادة بناء الدولة السعودية.</p>
+
+    <p>عُرف بالحكمة والشجاعة والصبر والقدرة على القيادة، واستطاع أن يقود مسيرة طويلة انتهت بتوحيد مناطق واسعة من الجزيرة العربية تحت راية دولة واحدة.</p>
+
+    <div class="quote">لم تكن قصة الملك عبدالعزيز مجرد استعادة مدينة، بل كانت بداية بناء دولة ومستقبل وطن.</div>
+
+   </div>
+
+   <div class="panel reveal"><div class="symbol">ع</div><div><h3>مؤسس المملكة العربية السعودية</h3><p>قائد ارتبط اسمه بمرحلة التوحيد والتأسيس، وبداية عهد جديد في تاريخ الجزيرة العربية.</p></div></div>
+
+  </div>
+
+ </div>
+
+</section>
+
+<section class="dark">
+
+ <div class="container">
+
+  <div class="heading reveal"><small>محطات أساسية</small><h2>أرقام من التاريخ</h2><div class="line"></div></div>
+
+  <div class="stats">
+
+   <div class="stat reveal"><strong>1876م</strong><span>عام الميلاد التقريبي</span></div>
+
+   <div class="stat reveal"><strong>1902م</strong><span>استرداد مدينة الرياض</span></div>
+
+   <div class="stat reveal"><strong>1932م</strong><span>إعلان توحيد المملكة</span></div>
+
+   <div class="stat reveal"><strong>1953م</strong><span>عام وفاة الملك عبدالعزيز</span></div>
+
+  </div>
+
+ </div>
+
+</section>
 
 <section class="timeline-section" id="timeline">
 
-  <div class="section-title">
+ <div class="container">
 
-    <small>خط زمني</small>
-
-    <h2>رحلة توحيد المملكة</h2>
-
-    <p>أهم المحطات التاريخية في مسيرة التأسيس</p>
-
-  </div>
+  <div class="heading reveal"><small>رحلة عبر الزمن</small><h2>الخط الزمني لحياة الملك عبدالعزيز</h2><div class="line"></div><p>محطات بارزة في مسيرة التأسيس وتوحيد المملكة.</p></div>
 
   <div class="timeline">
 
-    <div class="event">
+   <article class="event reveal"><div class="dot"></div><span class="year">1876م تقريبًا</span><h3>الميلاد والنشأة</h3><p>وُلد الملك عبدالعزيز في مدينة الرياض، ونشأ في أسرة آل سعود، وتلقى تعليمه وتربيته في بيئة ارتبطت بتاريخ الدولة السعودية.</p></article>
 
-      <div class="year">1902م</div>
+   <article class="event reveal"><div class="dot"></div><span class="year">1891م</span><h3>الانتقال إلى الكويت</h3><p>انتقل مع أسرته إلى الكويت بعد أحداث سياسية في نجد، وكانت هذه المرحلة جزءًا مهمًا من حياته قبل العودة إلى الرياض.</p></article>
 
-      <h3>استرداد الرياض</h3>
+   <article class="event reveal"><div class="dot"></div><span class="year">1902م</span><h3>استرداد الرياض</h3><p>نجح الملك عبدالعزيز في استرداد مدينة الرياض، وكانت هذه الخطوة بداية مرحلة جديدة من توحيد البلاد وإعادة تأسيس الدولة السعودية.</p></article>
 
-      <p>
+   <article class="event reveal"><div class="dot"></div><span class="year">1913م</span><h3>ضم الأحساء</h3><p>دخلت الأحساء ضمن مناطق الدولة السعودية في مسيرة توحيد المناطق الشرقية من الجزيرة العربية.</p></article>
 
-        استعاد الملك عبدالعزيز مدينة الرياض،
+   <article class="event reveal"><div class="dot"></div><span class="year">1921م</span><h3>توحيد نجد</h3><p>شهدت هذه المرحلة توسع الدولة في نجد وتعزيز مكانة الملك عبدالعزيز قائدًا للمشروع التوحيدي.</p></article>
 
-        وكانت بداية تأسيس الدولة السعودية الحديثة.
+   <article class="event reveal"><div class="dot"></div><span class="year">1925م</span><h3>دخول الحجاز</h3><p>دخلت مكة المكرمة ضمن الحكم السعودي، ثم اكتملت مراحل ضم الحجاز وتوحيد مناطقه.</p></article>
 
-      </p>
+   <article class="event reveal"><div class="dot"></div><span class="year">1932م</span><h3>إعلان توحيد المملكة</h3><p>صدر الإعلان التاريخي بتوحيد البلاد تحت اسم المملكة العربية السعودية في 23 سبتمبر 1932م.</p></article>
 
-    </div>
-
-    <div class="event">
-
-      <div class="year">1925م</div>
-
-      <h3>دخول مكة المكرمة</h3>
-
-      <p>
-
-        دخلت مكة المكرمة ضمن الدولة السعودية،
-
-        وتواصلت مراحل توحيد مناطق الحجاز.
-
-      </p>
-
-    </div>
-
-    <div class="event">
-
-      <div class="year">1932م</div>
-
-      <h3>إعلان المملكة العربية السعودية</h3>
-
-      <p>
-
-        صدر الأمر الملكي بتوحيد البلاد تحت اسم
-
-        المملكة العربية السعودية في 23 سبتمبر 1932م.
-
-      </p>
-
-    </div>
-
-    <div class="event">
-
-      <div class="year">1938م</div>
-
-      <h3>بداية تصدير النفط</h3>
-
-      <p>
-
-        شهد عهد الملك عبدالعزيز تصدير أول شحنة
-
-        من النفط السعودي، في محطة مهمة للاقتصاد الوطني.
-
-      </p>
-
-    </div>
+   <article class="event reveal"><div class="dot"></div><span class="year">1953م</span><h3>الوفاة والإرث التاريخي</h3><p>توفي الملك عبدالعزيز بعد مسيرة طويلة في التأسيس، تاركًا دولة موحدة وركائز أساسية لمواصلة البناء.</p></article>
 
   </div>
 
+ </div>
+
 </section>
 
-<!-- الإنجازات -->
+<section id="unification">
 
-<section id="achievements">
+ <div class="container">
 
-  <div class="section-title">
+  <div class="heading reveal"><small>من مدينة إلى دولة</small><h2>توحيد المملكة العربية السعودية</h2><div class="line"></div><p>كيف تحولت مسيرة استعادة الرياض إلى مشروع تأسيس دولة؟</p></div>
 
-    <small>أثر ممتد</small>
+  <div class="cards">
 
-    <h2>أبرز الإنجازات</h2>
+   <article class="card reveal"><div class="icon">⌂</div><h3>استرداد الرياض</h3><p>مثّل استرداد الرياض عام 1902م نقطة الانطلاق في مشروع توحيد البلاد. فقد أصبحت المدينة قاعدة انطلاق الملك عبدالعزيز لتعزيز نفوذه وبناء الدولة من جديد.</p></article>
 
-    <p>دعائم الدولة الحديثة في عهد الملك المؤسس</p>
+   <article class="card reveal"><div class="icon">◇</div><h3>توحيد المناطق</h3><p>امتدت مسيرة التوحيد عبر مراحل تاريخية متعددة، وشملت مناطق نجد والأحساء والحجاز وغيرها، ضمن مشروع جمع البلاد تحت قيادة واحدة.</p></article>
+
+   <article class="card reveal"><div class="icon">✦</div><h3>إعلان الدولة</h3><p>في 23 سبتمبر 1932م أُعلن توحيد البلاد باسم المملكة العربية السعودية، وأصبح هذا اليوم علامة فارقة في تاريخ الدولة.</p></article>
+
+   <article class="card reveal"><div class="icon">◎</div><h3>بداية مرحلة جديدة</h3><p>بدأ بعد إعلان التوحيد عهد جديد من تنظيم شؤون الدولة وتطوير مؤسساتها وتعزيز الاستقرار والارتباط بين مناطقها.</p></article>
 
   </div>
 
-  <div class="achievements">
+ </div>
 
-    <div class="achievement">
+</section>
 
-      <div class="icon">🏛️</div>
+<section class="achievements" id="achievements">
 
-      <h3>توحيد البلاد</h3>
+ <div class="container">
 
-      <p>
+  <div class="heading reveal"><small>بناء الدولة</small><h2>أبرز الإنجازات والتحولات</h2><div class="line"></div><p>امتد دور الملك عبدالعزيز إلى بناء مؤسسات الدولة.</p></div>
 
-        جمع مناطق واسعة تحت راية واحدة،
+  <div class="achievement-grid">
 
-        وأعلن قيام المملكة العربية السعودية.
+   <article class="achievement reveal"><b>01</b><h3>توحيد البلاد</h3><p>جمع مناطق واسعة من الجزيرة العربية تحت راية واحدة وأرسى أساس قيام المملكة الحديثة.</p></article>
 
-      </p>
+   <article class="achievement reveal"><b>02</b><h3>تنظيم الإدارة</h3><p>عمل على تنظيم شؤون الحكم والإدارة وتطوير الأجهزة الحكومية بما يتناسب مع احتياجات الدولة.</p></article>
 
-    </div>
+   <article class="achievement reveal"><b>03</b><h3>الأمن والاستقرار</h3><p>كان تعزيز الأمن والاستقرار من الأولويات التي ساعدت على ترسيخ وحدة الدولة وتطورها.</p></article>
 
-    <div class="achievement">
+   <article class="achievement reveal"><b>04</b><h3>التعليم</h3><p>شهد عهده اهتمامًا بالتعليم وظهور خطوات تنظيمية ساهمت في تطوير التعليم النظامي.</p></article>
 
-      <div class="icon">📜</div>
+   <article class="achievement reveal"><b>05</b><h3>الصحة</h3><p>شهدت البلاد بدايات تطوير الخدمات الصحية وتنظيم الرعاية الطبية في عدد من المناطق.</p></article>
 
-      <h3>بناء المؤسسات</h3>
+   <article class="achievement reveal"><b>06</b><h3>المواصلات والاتصالات</h3><p>اهتم بتطوير وسائل الاتصال والنقل التي ساعدت على ربط مناطق البلاد.</p></article>
 
-      <p>
+   <article class="achievement reveal"><b>07</b><h3>الاقتصاد والموارد</h3><p>شهد عهده تطورات اقتصادية مهمة، ومن أبرزها بدء أعمال التنقيب عن النفط وتوقيع اتفاقية الامتياز عام 1933م.</p></article>
 
-        بدأ تنظيم أجهزة الدولة وتطوير
+   <article class="achievement reveal"><b>08</b><h3>العلاقات الخارجية</h3><p>عمل على بناء علاقات مع دول العالم وتعزيز حضور الدولة الجديدة في المجتمع الدولي.</p></article>
 
-        المؤسسات الحكومية والإدارية.
-
-      </p>
-
-    </div>
-
-    <div class="achievement">
-
-      <div class="icon">📡</div>
-
-      <h3>تطوير الاتصالات</h3>
-
-      <p>
-
-        شهد عهده توسعًا في وسائل الاتصال،
-
-        ومنها البرقيات والاتصالات اللاسلكية.
-
-      </p>
-
-    </div>
-
-    <div class="achievement">
-
-      <div class="icon">🕋</div>
-
-      <h3>خدمة الحجاج</h3>
-
-      <p>
-
-        اهتم بتنظيم شؤون الحج وتطوير
-
-        الخدمات المقدمة لضيوف الرحمن.
-
-      </p>
-
-    </div>
-
-    <div class="achievement">
-
-      <div class="icon">🏫</div>
-
-      <h3>التعليم والصحة</h3>
-
-      <p>
-
-        شهدت البلاد خطوات تأسيسية في
-
-        التعليم والرعاية الصحية.
-
-      </p>
-
-    </div>
-
-    <div class="achievement">
-
-      <div class="icon">🛢️</div>
-
-      <h3>التحول الاقتصادي</h3>
-
-      <p>
-
-        بدأت مرحلة جديدة في الاقتصاد مع
-
-        اكتشاف النفط وتصديره.
-
-      </p>
-
-    </div>
+   <article class="achievement reveal"><b>09</b><h3>خدمة الحرمين الشريفين</h3><p>أولى اهتمامًا بمكة المكرمة والمدينة المنورة وشؤون الحجاج في إطار مسؤولية الدولة تجاه الحرمين.</p></article>
 
   </div>
 
-</section>
-
-<!-- القيم -->
-
-<section class="values">
-
-  <h2>قيم الملك المؤسس</h2>
-
-  <p>
-
-    ارتبطت مسيرة الملك عبدالعزيز بالعزم والحكمة
-
-    والشجاعة والعمل على توحيد البلاد وترسيخ الأمن
-
-    والاستقرار وبناء مؤسسات الدولة.
-
-  </p>
+ </div>
 
 </section>
 
-<!-- الحقوق -->
+<section>
+
+ <div class="container">
+
+  <div class="heading reveal"><small>صفات القيادة</small><h2>قيم ارتبطت بمسيرته</h2><div class="line"></div><p>قيم قيادية تظهر في مسيرة التأسيس.</p></div>
+
+  <div class="values">
+
+   <div class="value reveal"><strong>✧</strong><h3>الشجاعة</h3><p>الإقدام والثبات في مواجهة التحديات.</p></div>
+
+   <div class="value reveal"><strong>◇</strong><h3>الحكمة</h3><p>التفكير المتزن في اتخاذ القرارات.</p></div>
+
+   <div class="value reveal"><strong>✦</strong><h3>الصبر</h3><p>الاستمرار والعمل رغم صعوبة الطريق.</p></div>
+
+   <div class="value reveal"><strong>◎</strong><h3>العزيمة</h3><p>التمسك بالهدف والسعي لتحقيقه.</p></div>
+
+  </div>
+
+ </div>
+
+</section>
+
+<section class="closing">
+
+ <div class="container reveal">
+
+  <h2>إرث قائد وبداية وطن</h2><div class="line"></div>
+
+  <p>إن سيرة الملك عبدالعزيز ليست مجرد صفحات من الماضي، بل هي جزء من الهوية الوطنية وتاريخ تأسيس المملكة العربية السعودية. فقد ترك إرثًا تاريخيًا تمثل في توحيد البلاد ووضع أسس الدولة، لتواصل الأجيال من بعده مسيرة البناء والتطوير.</p>
+
+ </div>
+
+</section>
+
+<section class="sources" id="sources">
+
+ <div class="container">
+
+  <div class="heading reveal"><small>التوثيق والمعرفة</small><h2>مصادر للاطلاع والتوسع</h2><div class="line"></div><p>مصادر يمكن الرجوع إليها للتوسع والتحقق من المعلومات.</p></div>
+
+  <div class="source-list">
+
+   <div class="source reveal"><b>دارة الملك عبدالعزيز</b><a href="https://www.darah.org.sa/" target="_blank" rel="noopener">زيارة الموقع ↗</a></div>
+
+   <div class="source reveal"><b>الموقع الرسمي ليوم التأسيس</b><a href="https://www.foundingday.sa/" target="_blank" rel="noopener">زيارة الموقع ↗</a></div>
+
+   <div class="source reveal"><b>البوابة الوطنية السعودية</b><a href="https://www.my.gov.sa/" target="_blank" rel="noopener">زيارة الموقع ↗</a></div>
+
+  </div>
+
+ </div>
+
+</section>
+
+</main>
 
 <footer>
 
-  <p>
+ <p>موقع تعريفي وتاريخي عن الملك عبدالعزيز بن عبدالرحمن آل سعود</p>
 
-    © 2026 جميع الحقوق محفوظة
+ <strong>IIDR_5 — مؤيد إدريس</strong>
 
-    <strong>iidr_5 — مؤيد إدريس</strong>
-
-  </p>
-
-  <small>
-
-    موقع تعريفي وتاريخي عن الملك عبدالعزيز آل سعود رحمه الله
-
-  </small>
+ <p style="font-size:12px;margin-top:12px">مشروع تعليمي توثيقي</p>
 
 </footer>
+
+<button class="top" id="top" aria-label="العودة للأعلى">↑</button>
+
+<script>
+
+const menu=document.getElementById('menu');
+
+const links=document.getElementById('links');
+
+menu.addEventListener('click',()=>{
+
+ links.classList.toggle('open');
+
+ menu.textContent=links.classList.contains('open')?'✕':'☰';
+
+});
+
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{
+
+ links.classList.remove('open');menu.textContent='☰';
+
+}));
+
+const observer=new IntersectionObserver(entries=>{
+
+ entries.forEach(entry=>{
+
+  if(entry.isIntersecting){
+
+   entry.target.classList.add('show');
+
+   observer.unobserve(entry.target);
+
+  }
+
+ });
+
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+const topBtn=document.getElementById('top');
+
+window.addEventListener('scroll',()=>{
+
+ topBtn.classList.toggle('show',window.scrollY>450);
+
+});
+
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+</script>
 
 </body>
 
